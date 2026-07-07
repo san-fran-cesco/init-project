@@ -1,0 +1,25 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<ConfigDumpInfo xmlns="http://v8.1c.ru/8.3/xcf/dumpinfo" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" format="Hierarchical" version="2.20">
+	<ConfigVersions>
+		<Metadata name="CommonModule.ВзаимодействиеСОкномБраузера" id="3c00a9c1-1f80-4a6e-b2b1-6cfa7eb48786" configVersion="a160ce0a440a9b41b3d441cab1b84e3500000000"/>
+		<Metadata name="CommonModule.ВзаимодействиеСОкномБраузера.Module" id="3c00a9c1-1f80-4a6e-b2b1-6cfa7eb48786.0" configVersion="9e7e8b39fa01b143a6b3a03e8373337500000000"/>
+		<Metadata name="CommonModule.ВзаимодействиеСОкномБраузераКлиент" id="65b3b019-da51-49c4-be50-55c3bb6af34f" configVersion="01a8093bdef24c4d8ed2372e33ee5c6000000000"/>
+		<Metadata name="CommonModule.ВзаимодействиеСОкномБраузераКлиент.Module" id="65b3b019-da51-49c4-be50-55c3bb6af34f.0" configVersion="ee670d985f99bf4498db487a6985bcf900000000"/>
+		<Metadata name="CommonPicture.СтрелкаЛевоБелый" id="d9b0e2a2-dddf-4f87-a00c-cacbd7a60fc1" configVersion="e753dd0e15b2ad4abfb25cd434c9e41200000000"/>
+		<Metadata name="CommonPicture.СтрелкаЛевоБелый.Picture" id="d9b0e2a2-dddf-4f87-a00c-cacbd7a60fc1.0" configVersion="4e328d087239a643a676188ef3f9441a00000000"/>
+		<Metadata name="Configuration.Конфигурация" id="5f08ed7a-14c9-4a93-96b3-cb56feac4458" configVersion="e4423cfe5f071c4784db43d488aa5c9a00000000"/>
+		<Metadata name="Configuration.Конфигурация.ManagedApplicationModule" id="a2701955-7c62-4b72-993b-daf8247bd290.6" configVersion="5346f95606fcbf4a8ffc4d5a24177b7900000000"/>
+		<Metadata name="DataProcessor.ОдностраничноеПриложение" id="995b97e9-65d1-4b13-9b8f-38042d62d4a9" configVersion="d10482ca333ffb449aae4ead9f9722a800000000">
+			<Metadata name="DataProcessor.ОдностраничноеПриложение.Attribute.Страница" id="106390e1-c592-4b40-8d97-62de3d687f45"/>
+			<Metadata name="DataProcessor.ОдностраничноеПриложение.Attribute.ЗакрытиеРазрешено" id="50c61ec3-fb89-40a4-994c-ef4d0e6df6b1"/>
+		</Metadata>
+		<Metadata name="DataProcessor.ОдностраничноеПриложение.Form.ГлавнаяФорма" id="2adeb848-421c-4a77-9352-c1b8991f3763" configVersion="d1769838beb3a3448ccf5e77246e902600000000"/>
+		<Metadata name="DataProcessor.ОдностраничноеПриложение.Form.ГлавнаяФорма.Form" id="2adeb848-421c-4a77-9352-c1b8991f3763.0" configVersion="8cc2c55f8b92c74896b1512b77afecec00000000"/>
+		<Metadata name="DataProcessor.ОдностраничноеПриложение.Template.ФайлHTML" id="47f6b409-e97e-490a-b3f4-08b97c60cd76" configVersion="7c7a229b98e0e440bab7974166365e1100000000"/>
+		<Metadata name="DataProcessor.ОдностраничноеПриложение.Template.ФайлHTML.Template" id="47f6b409-e97e-490a-b3f4-08b97c60cd76.0" configVersion="cea45173529bc841b2f63ce9e325aa4400000000"/>
+		<Metadata name="Language.Русский" id="6107d970-d0b9-4167-802d-bec5ea764a2f" configVersion="48d48575a1feaa4aa791d41151bc059100000000"/>
+		<Metadata name="Style.Мобильный" id="4fb878fd-d0e3-445a-b168-10f3c3acf416" configVersion="93a95af53d1a7c4595a98301e319741e00000000"/>
+		<Metadata name="Style.Мобильный.Style" id="4fb878fd-d0e3-445a-b168-10f3c3acf416.0" configVersion="fc7dd3d418765b4985a7820375fac9c800000000"/>
+		<Metadata name="StyleItem.МобильныйЧерный" id="eaf61c6f-f557-4bfe-8b39-8cd035b354a2" configVersion="070089c3da08804384b0254fda82550400000000"/>
+	</ConfigVersions>
+</ConfigDumpInfo>
